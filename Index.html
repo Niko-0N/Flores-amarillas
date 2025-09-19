@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Día de las Flores Amarillas para Carlenys</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #fffbe6;
+      overflow: hidden;
+      height: 100vh;
+      width: 100vw;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    #flor {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%) scale(1);
+      transition: transform 0.3s cubic-bezier(.68,-0.55,.27,1.55);
+      z-index: 2;
+      cursor: pointer;
+    }
+    #mensaje {
+      position: absolute;
+      width: 100vw;
+      top: 70%;
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+      font-size: 2rem;
+      color: #e6b800;
+      font-weight: bold;
+      opacity: 0;
+      transition: opacity 1s;
+      z-index: 3;
+      text-shadow: 0 2px 8px #fffbe6;
+    }
+    .particula {
+      position: absolute;
+      pointer-events: none;
+      z-index: 1;
+      will-change: transform;
+    }
+  </style>
+</head>
+<body>
+  <div id="flor">
+    <!-- SVG Girasol Hermoso -->
+    <svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g>
+        <!-- Pétalos estilizados -->
+        <g>
+          <!-- 16 pétalos con rotación -->
+          <g>
+            <g>
+              <ellipse cx="90" cy="32" rx="18" ry="44" fill="#FFE066" stroke="#FFD600" stroke-width="3"/>
+            </g>
+            <g transform="rotate(22.5 90 90)"><ellipse cx="90" cy="32" rx="18" ry="44" fill="#FFE066" stroke="#FFD600" stroke-width="3"/></g>
+            <g transform="rotate(45 90 90)"><ellipse cx="90" cy="32" rx="18" ry="44" fill="#FFE066" stroke="#FFD600" stroke-width="3"/></g>
+            <g transform="rotate(67.5 90 90)"><ellipse cx="90" cy="32" rx="18" ry="44" fill="#FFE066" stroke="#FFD600" stroke-width="3"/></g>
+            <g transform="rotate(90 90 90)"><ellipse cx="90" cy="32" rx="18" ry="44" fill="#FFE066" stroke="#FFD600" stroke-width="3"/></g>
+            <g transform="rotate(112.5 90 90)"><ellipse cx="90" cy="32" rx="18" ry="44" fill="#FFE066" stroke="#FFD600" stroke-width="3"/></g>
+            <g transform="rotate(135 90 90)"><ellipse cx="90" cy="32" rx="18" ry="44" fill="#FFE066" stroke="#FFD600" stroke-width="3"/></g>
+            <g transform="rotate(157.5 90 90)"><ellipse cx="90" cy="32" rx="18" ry="44" fill="#FFE066" stroke="#FFD600" stroke-width="3"/></g>
+            <g transform="rotate(180 90 90)"><ellipse cx="90" cy="32" rx="18" ry="44" fill="#FFE066" stroke="#FFD600" stroke-width="3"/></g>
+            <g transform="rotate(202.5 90 90)"><ellipse cx="90" cy="32" rx="18" ry="44" fill="#FFE066" stroke="#FFD600" stroke-width="3"/></g>
+            <g transform="rotate(225 90 90)"><ellipse cx="90" cy="32" rx="18" ry="44" fill="#FFE066" stroke="#FFD600" stroke-width="3"/></g>
+            <g transform="rotate(247.5 90 90)"><ellipse cx="90" cy="32" rx="18" ry="44" fill="#FFE066" stroke="#FFD600" stroke-width="3"/></g>
+            <g transform="rotate(270 90 90)"><ellipse cx="90" cy="32" rx="18" ry="44" fill="#FFE066" stroke="#FFD600" stroke-width="3"/></g>
+            <g transform="rotate(292.5 90 90)"><ellipse cx="90" cy="32" rx="18" ry="44" fill="#FFE066" stroke="#FFD600" stroke-width="3"/></g>
+            <g transform="rotate(315 90 90)"><ellipse cx="90" cy="32" rx="18" ry="44" fill="#FFE066" stroke="#FFD600" stroke-width="3"/></g>
+            <g transform="rotate(337.5 90 90)"><ellipse cx="90" cy="32" rx="18" ry="44" fill="#FFE066" stroke="#FFD600" stroke-width="3"/></g>
+          </g>
+        </g>
+        <!-- Centro texturizado -->
+        <circle cx="90" cy="90" r="38" fill="url(#centroGirasol)" stroke="#A67C52" stroke-width="6"/>
+        <circle cx="90" cy="90" r="30" fill="#7C4A02" stroke="#A67C52" stroke-width="2"/>
+        <!-- Semillas con patrón -->
+        <g>
+          <circle cx="90" cy="70" r="3" fill="#A67C52"/>
+          <circle cx="110" cy="90" r="3" fill="#A67C52"/>
+          <circle cx="90" cy="110" r="3" fill="#A67C52"/>
+          <circle cx="70" cy="90" r="3" fill="#A67C52"/>
+          <circle cx="105" cy="75" r="2" fill="#FFD600"/>
+          <circle cx="75" cy="105" r="2" fill="#FFD600"/>
+          <circle cx="105" cy="105" r="2" fill="#FFD600"/>
+          <circle cx="75" cy="75" r="2" fill="#FFD600"/>
+        </g>
+      </g>
+      <defs>
+        <radialGradient id="centroGirasol" cx="0.5" cy="0.5" r="0.5" fx="0.5" fy="0.5" gradientUnits="objectBoundingBox">
+          <stop offset="0%" stop-color="#FFD600"/>
+          <stop offset="60%" stop-color="#A67C52"/>
+          <stop offset="100%" stop-color="#7C4A02"/>
+        </radialGradient>
+      </defs>
+    </svg>
+  </div>
+  <div id="mensaje">Feliz Día de las Flores Amarillas, Carlenys 🌼<br>Asi como las flores amarillas alegras y hacen mas brilloso mi mundo amor<br>
+ Amo que seas tu porque tu eres la persona que yo amo💘.</div>
+    <audio id="audioFlor" loop hidden>
+      <source src="Floricienta — Flores Amarillas [Letra] - armxndo.mp3" type="audio/mpeg">
+      Tu navegador no soporta el elemento de audio.
+    </audio>
+  <script>
+   const flor = document.getElementById('flor');
+const mensaje = document.getElementById('mensaje');
+let escala = 1;
+let maxEscala = 2.5;
+let minEscala = 1;
+let clicks = 0;
+let particulasActivas = false;
+let audioReproducido = false;
+
+flor.addEventListener('click', crecerFlor);
+flor.addEventListener('touchstart', crecerFlor);
+
+function crecerFlor() {
+  // Primer toque: reproducir audio solo una vez
+  if (!audioReproducido) {
+    const audio = document.getElementById('audioFlor');
+    audio.currentTime = 0;
+    audio.play();
+    audioReproducido = true;
+  }
+  // Si está en tamaño normal, agranda
+  if (escala < maxEscala) {
+    escala += 0.2;
+    flor.style.transform = `translate(-50%, -50%) scale(${escala})`;
+    clicks++;
+    if (escala >= maxEscala && !particulasActivas) {
+      particulasActivas = true;
+      mostrarMensaje();
+      lanzarParticulas();
+      // Cuando llegue al máximo, volver al estado inicial después de un breve tiempo
+      setTimeout(() => {
+        escala = minEscala;
+        flor.style.transform = `translate(-50%, -50%) scale(${escala})`;
+        clicks = 0;
+        // particulasActivas sigue true y el mensaje sigue visible
+        // No eliminamos partículas ni ocultamos el mensaje
+      }, 1200); // 1.2 segundos visible en grande
+    }
+  }
+}
+
+function mostrarMensaje() {
+  mensaje.style.opacity = 1;
+}
+
+function lanzarParticulas() {
+  for (let i = 0; i < 60; i++) {
+    crearParticula();
+  }
+}
+
+function crearParticula() {
+  const particula = document.createElement('div');
+  particula.className = 'particula';
+  particula.style.left = Math.random() * window.innerWidth + 'px';
+  particula.style.top = -40 + 'px';
+  particula.style.opacity = 0.92 + Math.random() * 0.08;
+  particula.style.transform = `scale(${0.5 + Math.random() * 0.8})`;
+  // Flor amarilla simple, diferente al girasol
+  particula.innerHTML = `
+    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g>
+        <ellipse cx="16" cy="6" rx="5" ry="10" fill="#FFEB3B" stroke="#FFD600" stroke-width="1"/>
+        <ellipse cx="16" cy="26" rx="5" ry="10" fill="#FFEB3B" stroke="#FFD600" stroke-width="1"/>
+        <ellipse cx="6" cy="16" rx="10" ry="5" fill="#FFEB3B" stroke="#FFD600" stroke-width="1"/>
+        <ellipse cx="26" cy="16" rx="10" ry="5" fill="#FFEB3B" stroke="#FFD600" stroke-width="1"/>
+        <ellipse cx="8" cy="8" rx="3" ry="6" fill="#FFF176" stroke="#FFD600" stroke-width="1"/>
+        <ellipse cx="24" cy="8" rx="3" ry="6" fill="#FFF176" stroke="#FFD600" stroke-width="1"/>
+        <ellipse cx="8" cy="24" rx="3" ry="6" fill="#FFF176" stroke="#FFD600" stroke-width="1"/>
+        <ellipse cx="24" cy="24" rx="3" ry="6" fill="#FFF176" stroke="#FFD600" stroke-width="1"/>
+      </g>
+      <circle cx="16" cy="16" r="5" fill="#FFD600" stroke="#E6B800" stroke-width="1.5"/>
+    </svg>
+  `;
+  document.body.appendChild(particula);
+  animarParticula(particula);
+}
+
+function animarParticula(particula) {
+  let y = -40;
+  let x = parseFloat(particula.style.left);
+  let velocidad = 1 + Math.random() * 1.2; // más lento
+  let oscilacion = 0.5 + Math.random() * 1.2; // menos oscilación
+  let direccion = Math.random() > 0.5 ? 1 : -1;
+  let giro = Math.random() * 360;
+  function mover() {
+    y += velocidad;
+    x += Math.sin(y / 32) * oscilacion * direccion; // más suave
+    giro += 0.5; // menos rotación
+    particula.style.top = y + 'px';
+    particula.style.left = x + 'px';
+    particula.style.transform += ` rotate(${giro}deg)`;
+    if (y < window.innerHeight + 40) {
+      requestAnimationFrame(mover);
+    } else {
+      particula.remove();
+      if (particulasActivas) crearParticula();
+    }
+  }
+  mover();
+}
+  </script>
+</body>
+</html>
